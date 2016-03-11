@@ -1,14 +1,17 @@
-About the App
+The software comes as a zip file. Download it [here](https://sourceforge.net/projects/saxon/files/latest/download?source=files). Unzip it into Applications.
 
-App name: saxon
-App description: XSLT and XQuery processor
-App website: http://saxon.sourceforge.net
-Install the App
+Open Terminal and paste the command:
 
-Press Command+Space and type Terminal and press enter/return key.
-Run in Terminal app:
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)" < /dev/null 2> /dev/null
-and press enter/return key. Wait for the command to finish.
-Run:
-brew install saxon
-Done! You can now use saxon.
+vim .bash_profile 
+
+paste the following into the file: 
+
+export PATH
+export PATH=$PATH:/Applications/saxon
+export SAXON=/Applications/saxon/
+export CLASSPATH=$CLASSPATH:/Applications/saxon/saxon9he.jar
+
+make sure the jar file name is the same: saxon9he.jar may be out of date. 
+
+Hit the ESC key to get into Normal (command) mode then type :q and press Enter . To quit without saving any changes, type :q! and press Enter .
+
