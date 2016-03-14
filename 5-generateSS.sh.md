@@ -1,8 +1,9 @@
 This script needs two arguments
 * Argument 1 is the organization name. This is the directory name in /Users/yourName/CrosswalksWorkflow/collections e.g. NASA, DataOne
 * Argument 2 is the Recommendation tag. This is the tag element's content for the recommendation components desired.
-Current Recommendations and their components:
-** ACDD - "ACDD_highlyRecommended,ACDD_recommended,ACDD_suggested"
+
+### Current Recommendations and their components:
+* ACDD - "ACDD_highlyRecommended,ACDD_recommended,ACDD_suggested"
 * CSW - "CSWCoreQueryables,CSWCoreReturnables,CSWAdditionalQueryables"
 * DCITE - "DataCite3.1Mandatory,DataCite3.1Recommended,DataCite3.1Optional"
 * UMM-C - "UMM-C_Required,UMM-C_HighlyRecommended,UMM-C_Recommended"
