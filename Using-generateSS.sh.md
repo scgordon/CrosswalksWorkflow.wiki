@@ -12,5 +12,5 @@ This script needs two arguments
 * LTER - "LTER_Identification,LTER_Discovery,LTER_Evaluation"
 * FGDC - "FGDC_Mandatory,FGDC_MandatoryIfApplicable"
 
-* The script runs generateSS.py and creates a new file with the output in the organization directory and a file name 
+The script runs generateSS.py and creates a new file with the output in the organization directory and a file name 
 comprised of the organization name followed by an underscore, a recommendation tag followed by an underscore and the string "recommendation.xlsx"
