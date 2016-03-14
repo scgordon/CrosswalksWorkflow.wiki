@@ -1,12 +1,12 @@
 Welcome to the CrosswalksWorkflow wiki! You should have both the Crosswalks and CrosswalksWorkflow repositories in the
 
-/Users/yourAccountName/ directory
+/Users/yourAccountName/ directory.
 
 The pages here facilitate setting up a local machine to succeed at the background processes the analysis works on. Once a user has accomplished setup the pages detailing the usage of scripts should be employed. A basic overview of the workflow is as follows:
 
 ### Step Zero: Follow the instructions on the following pages to prepare your computer.
-* [https://github.com/scgordon/CrosswalksWorkflow/wiki/How-to-Add-Saxon-Home-Edition](How to Add Saxon Home Edition)
-* [https://github.com/scgordon/CrosswalksWorkflow/wiki/How-to-Install-Anaconda](How To Install Anaconda)
+* [How to Add Saxon Home Edition](https://github.com/scgordon/CrosswalksWorkflow/wiki/How-to-Add-Saxon-Home-Edition)
+* [How To Install Anaconda](https://github.com/scgordon/CrosswalksWorkflow/wiki/How-to-Install-Anaconda)
 
 ### Step One: Create Branches for the Analysis
 * Create branches in both repositories entitled "organizationName_recTag" eg: DataOne_LTER or NASA_UMM-C. This will create a snapshot of all of the data that goes into an analysis. 
