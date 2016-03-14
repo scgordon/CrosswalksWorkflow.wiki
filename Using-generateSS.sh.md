@@ -13,4 +13,4 @@ This script needs two arguments
 * FGDC - "FGDC_Mandatory,FGDC_MandatoryIfApplicable"
 
 The script runs generateSS.py and creates a new file with the output in the organization directory and a file name 
-comprised of the organization name followed by an underscore, a recommendation tag followed by an underscore and the string "recommendation.xlsx"
+comprised of the organization name followed by an underscore, a recommendation tag followed by the string ".xlsx" e.g.: DataOne_UMM-C.xlsx
